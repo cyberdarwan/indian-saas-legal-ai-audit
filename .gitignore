@@ -1,0 +1,9 @@
+# Excluded local originals and raw inputs (never push to GitHub)
+_excluded_originals/
+raw_inputs/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+*.tmp
